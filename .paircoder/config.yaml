@@ -1,0 +1,7 @@
+project:
+  name: hello-frontend
+  stack: react
+  repo_url: https://github.com/BPSAI/hello-frontend
+
+pm:
+  provider: none
